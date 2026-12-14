@@ -22,6 +22,7 @@ export type Database = {
           locked_until: string | null
           paused_reason: string | null
         }
+        ComputedFields: never
         Insert: {
           id: string
           last_error?: string | null
@@ -51,12 +52,13 @@ export type Database = {
           published_at: string | null
           slug: string
           source_key: string | null
-          sources: Json
+          sources: NonNullable<Json>
           status: string
           title: string
           topic: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           content?: string
           cover_path?: string | null
@@ -69,7 +71,7 @@ export type Database = {
           published_at?: string | null
           slug: string
           source_key?: string | null
-          sources?: Json
+          sources?: NonNullable<Json>
           status?: string
           title: string
           topic?: string
@@ -87,7 +89,7 @@ export type Database = {
           published_at?: string | null
           slug?: string
           source_key?: string | null
-          sources?: Json
+          sources?: NonNullable<Json>
           status?: string
           title?: string
           topic?: string
@@ -109,6 +111,7 @@ export type Database = {
           source: string | null
           subject: string | null
         }
+        ComputedFields: never
         Insert: {
           briefing?: Json | null
           company?: string | null
@@ -145,6 +148,7 @@ export type Database = {
           id: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           avatar_url?: string | null
           created_at?: string
@@ -167,6 +171,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           id?: string
           role: Database["public"]["Enums"]["app_role"]
@@ -199,6 +204,7 @@ export type Database = {
           title: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           category: string
           created_at?: string
