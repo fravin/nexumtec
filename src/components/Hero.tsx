@@ -113,15 +113,20 @@ const Hero = () => {
 
         <AnimatedSection animation="slideUp" delay={100}>
           <h1 className="serif-display mx-auto mb-8 max-w-5xl text-[2.2rem] leading-[1.14] text-foreground sm:text-[4rem] sm:leading-[1.04] md:text-[5.5rem] lg:text-[6.25rem]">
-            Tecnologia humanizada para <em>clínicas</em> e <em>empresas</em> que querem crescer com inteligência.
+            Fortaleça sua <em>presença digital</em>. Transforme seu negócio com <em>tecnologia</em>.
           </h1>
         </AnimatedSection>
 
         <AnimatedSection animation="slideUp" delay={200}>
-          <p className="text-base md:text-lg text-muted-foreground max-w-2xl mx-auto leading-relaxed mb-12">
-            Automação, IA aplicada e gestão eficiente para reduzir falhas, otimizar processos e melhorar a experiência
-            dos pacientes e clientes.
-          </p>
+          <div className="mb-12">
+            <p className="text-base md:text-lg text-muted-foreground max-w-2xl mx-auto leading-relaxed">
+              Criamos sites, gerenciamos redes sociais, estruturamos o atendimento digital e desenvolvemos sistemas,
+              automações e soluções de inteligência artificial para clínicas e empresas.
+            </p>
+            <p className="mt-4 text-sm text-muted-foreground max-w-2xl mx-auto leading-relaxed">
+              Tecnologia que aproxima pessoas, simplifica processos e gera oportunidades.
+            </p>
+          </div>
         </AnimatedSection>
 
         <AnimatedSection animation="slideUp" delay={300}>
@@ -133,7 +138,7 @@ const Hero = () => {
               className="group w-full max-w-sm self-center whitespace-normal text-center leading-tight sm:w-auto"
             >
               <Link to="/briefing">
-                Diagnóstico Gratuito
+                Solicitar diagnóstico digital
                 <ArrowRight className="h-4 w-4 group-hover:translate-x-1 transition-transform" />
               </Link>
             </Button>
@@ -144,7 +149,7 @@ const Hero = () => {
               onClick={() => scrollTo("#verticais")}
               className="w-full max-w-sm self-center whitespace-normal text-center leading-tight sm:w-auto"
             >
-              Ver como funciona
+              Conhecer nossas soluções
             </Button>
           </div>
         </AnimatedSection>

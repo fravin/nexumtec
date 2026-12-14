@@ -1,3 +1,7 @@
+# Etapa 01 — Seção principal
+- [x] Atualizar título, subtítulo, assinatura e rótulos dos botões sem alterar os destinos ou a identidade visual.
+- [x] Validar desktop (1280 px), celulares (375 e 495 px), H1 único e funcionamento dos dois botões.
+
 # Criação de sites
 - [x] Criar página comercial com formatos e modelos demonstrativos.
 - [x] Integrar navegação e conteúdo SEO da nova oferta.
