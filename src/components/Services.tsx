@@ -1,4 +1,4 @@
-import { Cog, BarChart3, Bot, Map, HeartPulse, FlaskConical, ArrowRight } from "lucide-react";
+import { Cog, Bot, Globe2, MessagesSquare, ArrowRight } from "lucide-react";
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { AnimatedSection } from "@/components/AnimatedSection";
@@ -7,45 +7,51 @@ const Services = () => {
   const services = [
     {
       num: "01",
-      icon: Cog,
-      title: "Desenvolvimento de Sistemas",
-      desc: "Sistemas personalizados que automatizam processos internos, eliminam planilhas e integram todas as áreas da empresa em uma plataforma única.",
-      tags: ["Sistemas Web", "ERP", "APIs REST", "Integrações"],
+      icon: Globe2,
+      title: "Presença Digital",
+      desc: "Fortaleça sua marca, amplie sua visibilidade e conquiste novas oportunidades no ambiente digital.",
+      items: [
+        "Criação de sites e landing pages.",
+        "Gestão de Instagram e redes sociais.",
+        "Planejamento e produção de conteúdo.",
+        "SEO e posicionamento digital.",
+      ],
     },
     {
       num: "02",
-      icon: BarChart3,
-      title: "Business Intelligence & Power BI",
-      desc: "Dados brutos se tornam dashboards estratégicos. Sua liderança toma decisões com base em fatos, não em intuição ou relatórios desatualizados.",
-      tags: ["Dashboards", "KPIs", "Relatórios Automáticos", "Financeiro"],
+      icon: MessagesSquare,
+      title: "Atendimento Digital",
+      desc: "Organize seus canais de comunicação e proporcione uma experiência mais eficiente e humanizada.",
+      items: [
+        "Estruturação do WhatsApp Business.",
+        "CRM e gestão de contatos.",
+        "Padronização do atendimento.",
+        "Integração de canais digitais.",
+      ],
     },
     {
       num: "03",
-      icon: Bot,
-      title: "Inteligência Artificial & Automação",
-      desc: "Processos repetitivos automatizados com IA. Sua equipe foca no estratégico enquanto a máquina executa o operacional com zero erros.",
-      tags: ["Chatbots IA", "RPA", "WhatsApp", "Power Automate"],
+      icon: Cog,
+      title: "Desenvolvimento de Soluções Digitais",
+      desc: "Transforme necessidades reais em sistemas e aplicações desenvolvidos para sua operação.",
+      items: [
+        "Sistemas personalizados.",
+        "Aplicações web.",
+        "Plataformas de gestão.",
+        "Integrações de sistemas e APIs.",
+      ],
     },
     {
       num: "04",
-      icon: HeartPulse,
-      title: "Especialização em Saúde",
-      desc: "15 anos na área: faturamento hospitalar, auditoria de glosas, indicadores assistenciais e automação administrativa. Domínio que poucos têm.",
-      tags: ["Faturamento", "TISS/TUSS", "Glosas", "Dashboards Clínicos"],
-    },
-    {
-      num: "05",
-      icon: FlaskConical,
-      title: "Machine Learning & Ciência de Dados",
-      desc: "Modelos preditivos que antecipam demanda, identificam padrões e reduzem desperdício. Ciência de dados aplicada ao problema real do cliente.",
-      tags: ["Python", "Scikit-learn", "Previsão de Demanda", "SQL"],
-    },
-    {
-      num: "06",
-      icon: Map,
-      title: "Consultoria em Processos",
-      desc: "Mapeamos onde está o gargalo e redesenhamos o fluxo para operar com menos esforço, menos erro e mais previsibilidade operacional.",
-      tags: ["Diagnóstico", "BPM", "Padronização", "Otimização"],
+      icon: Bot,
+      title: "Inteligência Artificial e Automação",
+      desc: "Reduza tarefas repetitivas, conecte informações e melhore suas decisões com tecnologia inteligente.",
+      items: [
+        "Agentes de inteligência artificial.",
+        "Automação de processos.",
+        "Business Intelligence.",
+        "Dashboards e análise de dados.",
+      ],
     },
   ];
 
@@ -55,18 +61,18 @@ const Services = () => {
         <AnimatedSection animation="slideUp">
           <div className="section-label mb-5">O que fazemos</div>
           <h2 className="serif-display text-3xl sm:text-4xl md:text-5xl lg:text-6xl text-foreground mb-5">
-            Soluções que geram
+            Soluções digitais para cada etapa
             <br />
-            <em>eficiência real</em>
+            <em>do seu negócio.</em>
           </h2>
           <p className="text-muted-foreground max-w-xl leading-relaxed mb-10 sm:mb-14 md:mb-16">
-            Não vendemos tecnologia por tecnologia. Cada projeto resolve um problema
-            específico e entrega ROI mensurável.
+            Da presença online à automação de processos, conectamos estratégia,
+            desenvolvimento e tecnologia.
           </p>
         </AnimatedSection>
 
         {/* Hairline grid */}
-        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-px bg-border border border-border">
+        <div className="grid sm:grid-cols-2 gap-px bg-border border border-border">
           {services.map((s, i) => {
             const Icon = s.icon;
             return (
@@ -89,16 +95,17 @@ const Services = () => {
                   <p className="text-sm text-muted-foreground leading-relaxed mb-6">
                     {s.desc}
                   </p>
-                  <div className="flex flex-wrap gap-1.5">
-                    {s.tags.map((t) => (
-                      <span
-                        key={t}
-                        className="font-mono text-[0.65rem] tracking-[0.08em] uppercase text-muted-foreground px-2.5 py-1 border border-border"
+                  <ul className="space-y-2.5">
+                    {s.items.map((item) => (
+                      <li
+                        key={item}
+                        className="flex items-start gap-2.5 text-sm text-muted-foreground leading-relaxed"
                       >
-                        {t}
-                      </span>
+                        <span aria-hidden="true" className="mt-[0.65em] h-1 w-1 shrink-0 bg-primary" />
+                        <span>{item}</span>
+                      </li>
                     ))}
-                  </div>
+                  </ul>
                   <div className="absolute bottom-0 left-0 right-0 h-px bg-gradient-gold-line opacity-0 group-hover:opacity-100 transition-opacity" />
                 </article>
               </AnimatedSection>
