@@ -5,7 +5,7 @@ import { resolve, dirname } from "path";
 
 const BASE = "https://www.nexumtec.com.br";
 const routes = [
-  { path: "/", title: "Nexum Tecnologia | Automação, IA e BI para clínicas e empresas", description: "Tecnologia humanizada para negócios e saúde: automação de processos, IA aplicada, BI e criação de sites para clínicas e empresas no Rio de Janeiro.", priority: "1.0" },
+  { path: "/", title: "Nexum Tecnologia | Presença digital, automação e inteligência para negócios e saúde", description: "Desenvolvimento de sites profissionais, sistemas sob medida, atendimento com IA e automação de processos para clínicas e empresas no Rio de Janeiro.", priority: "1.0" },
   { path: "/sobre", title: "Sobre a Nexum | Flávio de Souza, dados e tecnologia na saúde", description: "Conheça a história da Nexum Tecnologia e de Flávio de Souza: mais de 15 anos em saúde, dados e tecnologia aplicada para clínicas e empresas.", priority: "0.8" },
   { path: "/saude", title: "Tecnologia para Clínicas | Gestão de Glosas, IA e BI — Nexum", description: "Sistemas de faturamento, gestão de glosas, automação de atendimento com IA e BI para clínicas e hospitais. Menos retrabalho e mais receita recuperada.", priority: "0.9" },
   { path: "/negocios", title: "Automação de Processos e BI para Empresas | Nexum Tecnologia", description: "Automatize tarefas repetitivas, integre a NFSe Nacional e acompanhe indicadores em Power BI. Consultoria e desenvolvimento sob medida para sua operação.", priority: "0.9" },

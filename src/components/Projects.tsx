@@ -1,4 +1,6 @@
 import { AnimatedSection } from "@/components/AnimatedSection";
+import { Link } from "react-router-dom";
+import { ArrowRight } from "lucide-react";
 
 type Case = {
   num: string;
@@ -149,6 +151,21 @@ const Projects = () => {
             </AnimatedSection>
           ))}
         </div>
+        <AnimatedSection animation="slideUp">
+          <div className="mt-8 border border-border bg-card p-6 sm:p-8 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+            <p className="text-sm text-muted-foreground leading-relaxed max-w-xl">
+              Procurando criação de sites institucionais e landing pages?
+              Conheça nossos modelos demonstrativos e inspire o seu projeto.
+            </p>
+            <Link
+              to="/criacao-de-sites"
+              className="inline-flex min-h-11 items-center gap-2 self-start text-sm font-semibold text-primary underline-offset-4 hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 sm:shrink-0"
+            >
+              Ver modelos de sites
+              <ArrowRight className="h-4 w-4 shrink-0" aria-hidden="true" />
+            </Link>
+          </div>
+        </AnimatedSection>
       </div>
     </section>
   );

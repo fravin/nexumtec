@@ -23,8 +23,8 @@ const CallToAction = () => {
           Próximo passo
         </div>
         <h2 className="serif-display text-foreground text-3xl sm:text-4xl md:text-5xl lg:text-6xl mb-6">
-          Pronto para transformar
-          <br />sua operação <em>com dados e IA?</em>
+          Pronto para transformar a presença
+          <br />e os processos <em>do seu negócio?</em>
         </h2>
         <p className="text-muted-foreground text-base md:text-lg max-w-2xl mx-auto mb-10 sm:mb-12 leading-relaxed">
           Diagnóstico gratuito de 30 a 45 minutos. Atendimento consultivo — sem SDR,

@@ -146,7 +146,7 @@ const Hero = () => {
             <Button
               variant="glass"
               size="lg"
-              onClick={() => scrollTo("#verticais")}
+              onClick={() => scrollTo("#servicos")}
               className="w-full max-w-sm self-center whitespace-normal text-center leading-tight sm:w-auto"
             >
               Conhecer nossas soluções

@@ -24,7 +24,7 @@ const Verticals = () => {
       tone: "accent" as const,
       eyebrow: "Saúde",
       title: "Para clínicas e hospitais que querem cuidar melhor",
-      desc: "13+ anos de experiência hospitalar aplicados a tecnologia: faturamento, glosas, indicadores e fluxos administrativos sem fricção para a equipe assistencial.",
+      desc: "15 anos na área da Saúde e tecnologia aplicada: faturamento, glosas, indicadores e fluxos administrativos sem fricção para a equipe assistencial.",
       items: [
         "Faturamento e gestão de glosas",
         "Indicadores clínicos e operacionais",

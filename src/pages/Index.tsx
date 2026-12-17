@@ -35,8 +35,8 @@ const Index = () => {
   return (
     <div className="min-h-screen">
       <Seo
-        title="Nexum Tecnologia | Automação, IA e BI para clínicas e empresas"
-        description="Automação de processos, IA aplicada, Power BI e integração com a NFSe Nacional. Tecnologia sob medida para clínicas e empresas no Rio de Janeiro."
+        title="Nexum Tecnologia | Presença digital, automação e inteligência para negócios e saúde"
+        description="Desenvolvimento de sites profissionais, sistemas sob medida, atendimento com IA e automação de processos para clínicas e empresas no Rio de Janeiro."
         path="/"
       />
       <Header />

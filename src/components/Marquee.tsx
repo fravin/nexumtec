@@ -1,12 +1,12 @@
 const items = [
-  "Desenvolvimento de Sistemas",
-  "Business Intelligence",
+  "Presença Digital",
+  "Criação de Sites",
   "Inteligência Artificial",
   "Automação de Processos",
-  "Power BI",
+  "Atendimento Digital",
+  "Sistemas Sob Medida",
   "Soluções para Saúde",
-  "Machine Learning",
-  "Consultoria Estratégica",
+  "Transformação de Negócios",
 ];
 
 const Marquee = () => {

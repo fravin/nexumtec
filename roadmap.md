@@ -1,3 +1,9 @@
+# Revisão da homepage — A a E
+- [x] Alinhar metadados, destino de soluções, experiência em Saúde, faixa de serviços e chamada final.
+- [x] Validar os cinco ajustes em desktop e celular.
+- [x] Incluir atalho para modelos demonstrativos na seção Projetos (passo 3 escolhido).
+- [x] Validar o atalho para a vitrine de sites, incluindo navegação por teclado.
+
 # Etapa 03 — Menu principal
 - [x] Organizar sete itens e submenus sem alterar outras partes do site.
 - [x] Validar destinos, teclado, fechamento e apresentação em desktop e celular.
