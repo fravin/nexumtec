@@ -1,3 +1,7 @@
+# Cartões da seção principal — Pilares atuais
+- [x] Atualizar os quatro cartões, preservando o visual e as demais seções.
+- [x] Validar cartões em computador, tablet e celular e reconferir as seis prioridades solicitadas.
+
 # Revisão da homepage — A a E
 - [x] Alinhar metadados, destino de soluções, experiência em Saúde, faixa de serviços e chamada final.
 - [x] Validar os cinco ajustes em desktop e celular.

@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
-import { ArrowRight, Bot, HeartPulse, Workflow, Users } from "lucide-react";
+import { ArrowRight, Bot, Globe2, MessagesSquare, Cog } from "lucide-react";
 import { AnimatedSection } from "@/components/AnimatedSection";
 import heroVideo from "@/assets/videos/healthcare-data-loop.mp4.asset.json";
 import heroPoster from "@/assets/videos/healthcare-data-poster.webp.asset.json";
@@ -36,24 +36,24 @@ const Hero = () => {
 
   const pillars = [
     {
+      icon: Globe2,
+      title: "Presença Digital",
+      desc: "Sites e redes sociais para fortalecer sua marca e conectar seu negócio a novos clientes.",
+    },
+    {
+      icon: MessagesSquare,
+      title: "Atendimento Digital",
+      desc: "Canais e fluxos organizados para aproximar pessoas e melhorar o atendimento de clientes e pacientes.",
+    },
+    {
+      icon: Cog,
+      title: "Desenvolvimento de Soluções Digitais",
+      desc: "Sistemas sob medida para simplificar a operação e apoiar o crescimento de clínicas e empresas.",
+    },
+    {
       icon: Bot,
-      title: "Automação Inteligente + IA Aplicada",
-      desc: "Tecnologia que executa o repetitivo para sua equipe focar no que importa.",
-    },
-    {
-      icon: HeartPulse,
-      title: "Experiência do Paciente + Atendimento Humanizado",
-      desc: "Sistemas que respeitam o tempo de quem cuida e o tempo de quem é cuidado.",
-    },
-    {
-      icon: Workflow,
-      title: "Gestão Simples + Produtividade",
-      desc: "Painéis e fluxos claros para decidir rápido — sem planilhas dispersas.",
-    },
-    {
-      icon: Users,
-      title: "Treinamento de Equipes + Organização",
-      desc: "Implantação com pessoas, não só com software. Capacitamos quem opera.",
+      title: "Inteligência Artificial e Automação",
+      desc: "IA e automações para reduzir tarefas repetitivas e dar mais tempo à equipe para o que importa.",
     },
   ];
 
