@@ -1,28 +1,38 @@
 # Nexum Tecnologia
 
-> Tecnologia humanizada para saúde e negócios — automação inteligente, IA aplicada, BI e desenvolvimento de sistemas para clínicas e empresas no Brasil.
+> Tecnologia humanizada para negócios e saúde — presença digital, atendimento digital, soluções sob medida, inteligência artificial e automação.
 
-Fundada por Flávio de Souza, a Nexum Tecnologia une 15+ anos de experiência em gestão hospitalar (faturamento, glosas, TISS/TUSS, indicadores assistenciais) com automação, ciência de dados e IA aplicada. Atendimento no Rio de Janeiro e remoto.
+Fundada por Flávio de Souza, a Nexum Tecnologia une mais de 15 anos de experiência na área da saúde com desenvolvimento de soluções digitais, ciência de dados e IA aplicada. Atende clínicas, consultórios, empresas prestadoras de serviços, pequenas e médias empresas e profissionais liberais no Rio de Janeiro e remotamente no Brasil.
+
+Os modelos da vitrine são demonstrativos e não representam clientes. Orçamentos e prazos são definidos conforme o escopo. Indexação, posição em buscas e citações por assistentes de IA não são garantidas.
 
 ## Pages
 
-- [Home](/): Visão geral, serviços, projetos e diagnóstico gratuito.
-- [Sobre](/sobre): Jornada do fundador, linha do tempo profissional, competências e formação.
-- [Saúde](https://www.nexumtec.com.br/saude): Gestão de glosas, faturamento, IA no atendimento e BI para clínicas e hospitais.
-- [Negócios](https://www.nexumtec.com.br/negocios): Automação de processos, integração com a NFSe Nacional e Power BI para empresas.
-- [Blog](https://www.nexumtec.com.br/blog): Notícias e artigos sobre tecnologia, IA e saúde hospitalar privada.
-- [Contato](https://www.nexumtec.com.br/contato): Formulário, WhatsApp e e-mail para solicitar diagnóstico ou orçamento.
-- [Criação de sites](https://www.nexumtec.com.br/criacao-de-sites): Sites institucionais, landing pages, sites para clínicas, catálogos, portfólios e portais sob medida. Modelos demonstrativos, processo de trabalho e perguntas frequentes.
+- [Home](/): Visão geral, quatro pilares, segmentos, projetos e diagnóstico gratuito.
+- [Sobre](/sobre): Trajetória de Flávio de Souza, experiência profissional, competências e formação.
+- [Saúde](/saude): Gestão de glosas, faturamento, atendimento, dados e soluções digitais para clínicas e hospitais.
+- [Negócios](/negocios): Automação de processos, atendimento digital, sistemas sob medida e indicadores para empresas.
+- [Criação de sites](/criacao-de-sites): Sites institucionais, landing pages, catálogos, portfólios e modelos demonstrativos.
+- [Sites para clínicas](/sites-para-clinicas): Estrutura, conteúdo, atendimento e cuidados para sites de clínicas e consultórios.
+- [Blog](/blog): Notícias e análises sobre tecnologia, IA, saúde e negócios.
+- [Contato](/contato): Formulário, WhatsApp e e-mail para conversar com a Nexum.
+- [Briefing de projeto](/briefing): Formulário guiado para apresentar o negócio e as necessidades do projeto.
 
-## Criação de sites profissionais
+## Soluções
 
-A Nexum Tecnologia cria sites para empresas, clínicas e prestadores de serviços no Rio de Janeiro e atende remotamente outras regiões do Brasil. Os projetos são planejados conforme o objetivo comercial e podem incluir design responsivo, estrutura técnica para SEO, formulários, WhatsApp e integrações definidas no escopo. Orçamento e prazo são personalizados. A vitrine apresenta modelos conceituais, não cases de clientes. Indexação, posição em buscas e citações por assistentes de IA não são garantidas.
+- [Presença Digital](/criacao-de-sites): Criação de sites, landing pages e estruturas de conteúdo para apresentar marcas e facilitar contatos.
+- [Atendimento Digital](/negocios): Organização de canais e fluxos de atendimento, incluindo automações com participação humana quando necessária.
+- [Desenvolvimento de Soluções Digitais](/negocios): Sistemas web, portais, integrações e recursos planejados para a operação de cada negócio.
+- [Inteligência Artificial e Automação](/negocios): IA aplicada, automação de tarefas e apoio à decisão com revisão e limites definidos.
+- [Tecnologia para saúde](/saude): Projetos para faturamento, gestão de glosas, processos assistenciais e indicadores.
+
+## Conteúdo em destaque
+
+- [Artigos do Flávio](/blog): Textos autorais identificados no blog, com autoria e ligação para sua trajetória profissional.
+- [Fontes e leituras relacionadas](/blog): Os artigos apresentam fontes quando utilizadas e links para conteúdos do mesmo tema.
 
 ## Contato
 
-- E-mail: contato@nexumtec.com.br
-- WhatsApp: +55 21 98146-6912
-- Página de contato (criação de sites no Rio de Janeiro): https://www.nexumtec.com.br/contato
-
-## Sites para profissionais da saúde
-A Nexum cria sites institucionais e landing pages de perfil para fisioterapeutas, psicólogos, educadores físicos, personal trainers e nutricionistas. Modelos demonstrativos: https://www.nexumtec.com.br/criacao-de-sites#modelos-saude
+- [Formulário de contato](/contato): Solicite um diagnóstico ou apresente uma necessidade comercial.
+- [WhatsApp](https://wa.me/5521981466912): Conversa com a Nexum pelo número +55 21 98146-6912.
+- [E-mail](mailto:contato@nexumtec.com.br): contato@nexumtec.com.br.

@@ -21,6 +21,7 @@ import Footer from "@/components/Footer";
 import WhatsAppButton from "@/components/WhatsAppButton";
 import ScrollToTop from "@/components/ScrollToTop";
 import AIChatbot from "@/components/AIChatbot";
+import BlogReadings from "@/components/BlogReadings";
 import { Button } from "@/components/ui/button";
 import { AnimatedSection } from "@/components/AnimatedSection";
 import {
@@ -119,8 +120,8 @@ const casesNegocios = [
   {
     tag: "Integração fiscal",
     title: "Emissão de NFSe via API",
-    kpi: "Emissão em 1 clique · menos retrabalho",
-    desc: "Sistema próprio conectado à API oficial de NFSe que simplifica drasticamente a emissão de notas fiscais de serviço. Fim do passo a passo manual no portal da prefeitura.",
+    kpi: "Com poucos cliques · menos retrabalho",
+    desc: "Sistema próprio conectado à NFSe Nacional que simplifica a emissão de notas fiscais de serviço e reduz o passo a passo manual no portal.",
   },
   {
     tag: "Sistema próprio · uso pessoal",
@@ -200,6 +201,7 @@ const serviceJsonLd = {
   description:
     "Automações de WhatsApp e e-mail, RPA, sistemas web sob medida, dashboards Power BI e IA aplicada a negócios de qualquer nicho.",
   url: "https://www.nexumtec.com.br/negocios",
+  provider: { "@id": "https://www.nexumtec.com.br/#organization" },
   areaServed: "BR",
 };
 
@@ -279,20 +281,20 @@ const Negocios = () => {
               <AnimatedSection animation="slideInLeft">
                 <div className="section-label mb-4">Quem fala com você</div>
                 <h2 className="serif-display text-3xl md:text-4xl text-foreground leading-tight">
-                  Eu entendo o seu dia a dia porque <em>resolvo gargalos há mais de 13 anos</em>.
+                  Nossa experiência reúne <em>mais de 15 anos resolvendo gargalos</em>.
                 </h2>
               </AnimatedSection>
               <AnimatedSection animation="slideInRight">
                 <div className="space-y-4 text-foreground/90 leading-relaxed">
                   <p>
-                    Antes de a Nexum nascer, passei mais de uma década dentro de empresas resolvendo o mesmo
-                    tipo de problema: planilha que ninguém atualiza, equipe sobrecarregada com tarefa repetitiva,
-                    relatório que demora dias para ficar pronto, cliente esperando resposta no WhatsApp.
+                    A trajetória que deu origem à Nexum reúne mais de 15 anos enfrentando o mesmo
+                    tipo de problema: planilha que ninguém atualiza, equipe sobrecarregada com tarefa
+                    repetitiva, relatório demorado e cliente esperando resposta no WhatsApp.
                   </p>
                   <p>
-                    Hoje, formado em Sistemas de Informação e pós-graduado em Ciência de Dados, eu uso
-                    automação, IA e desenvolvimento sob medida para resolver <em>exatamente</em> essas dores —
-                    em qualquer nicho. Comércio, serviços, indústria, educação, jurídico, imobiliário.
+                    Com formação em Sistemas de Informação e pós-graduação em Ciência de Dados e Big
+                    Data Analytics, a Nexum usa automação, IA e desenvolvimento sob medida para resolver
+                    <em> exatamente</em> essas dores em comércio, serviços, indústria, educação, jurídico e imobiliário.
                   </p>
                   <p className="text-primary font-medium">
                     A Nexum Tecnologia entrega tecnologia que cabe na sua operação — e respeita quem faz ela girar.
@@ -500,6 +502,8 @@ const Negocios = () => {
             </div>
           </div>
         </section>
+
+        <BlogReadings topic="ia" title="IA e automação para decidir melhor" description="Conteúdos sobre adoção responsável, processos e pessoas para empresas que querem evoluir com tecnologia." />
 
         {/* FAQ */}
         <section className="py-16 sm:py-20 md:py-24 lg:py-32 bg-background">

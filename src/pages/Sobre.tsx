@@ -21,8 +21,9 @@ const Sobre = () => {
     <div className="min-h-screen">
       <Seo
         title="Sobre a Nexum | Flávio de Souza, dados e tecnologia na saúde"
-        description="Da feira livre à ciência de dados: mais de 13 anos resolvendo gargalos de faturamento, glosas e processos em clínicas e empresas. Conheça a história."
+        description="Da feira livre à ciência de dados: mais de 15 anos em saúde e tecnologia, com experiência em faturamento, glosas e processos. Conheça a história de Flávio de Souza."
         path="/sobre"
+        jsonLd={{ "@context": "https://schema.org", "@type": "Person", "@id": "https://www.nexumtec.com.br/sobre#flavio-de-souza", name: "Flávio de Souza", url: "https://www.nexumtec.com.br/sobre", jobTitle: "Fundador da Nexum Tecnologia", worksFor: { "@id": "https://www.nexumtec.com.br/#organization" }, knowsAbout: ["Gestão hospitalar", "Faturamento e glosas", "Ciência de dados", "Inteligência artificial", "Automação de processos"], sameAs: ["https://www.linkedin.com/in/flaviodesouza10/", "https://github.com/flaviodesouza10"] }}
       />
 
       <Header />

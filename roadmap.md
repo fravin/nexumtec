@@ -21,6 +21,18 @@
 - [x] Integrar navegação e conteúdo SEO da nova oferta.
 - [x] Validar telas, contatos e metadados no navegador.
 
+# Evolução de SEO, conteúdo e conversão
+- [x] Criar inventário dos 31 posts publicados e identificar grupos de revisão.
+- [x] Adicionar autoria, leituras relacionadas, CTAs contextuais e dados estruturados aos artigos.
+- [x] Fortalecer Saúde, Negócios e Criação de Sites com conteúdo e links internos.
+- [x] Criar a página-piloto para sites de clínicas e consultórios.
+- [x] Preparar quatro artigos autorais como rascunhos para revisão do Flávio.
+- [x] Atualizar llms.txt, dados da organização e pré-renderização de artigos.
+- [x] Instrumentar conversões e validar o catálogo de eventos.
+- [x] Validar desktop, celular, metadados, links, build e geração estática de 40 páginas.
+- [ ] Revisar os textos dos grupos prioritários no painel — aguarda aprovação humana das alterações antes de modificar artigos já publicados.
+- [ ] Confirmar a propriedade do domínio personalizado no Search Console — a ferramenta não encontrou propriedade verificada para o endereço lovable.app.
+
 # Gerenciamento da vitrine de sites
 - [x] Criar acesso protegido e perfil do administrador.
 - [x] Criar cadastro, edição, publicação e envio de imagens próprias.

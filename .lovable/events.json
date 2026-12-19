@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "events": {
+    "project.briefing_submitted": {
+      "event_schema_version": 1,
+      "description": "A visitor successfully submitted the project briefing without recording personal contact details in the event.",
+      "privacy": {
+        "contains_pii": false,
+        "purpose": "product_analytics"
+      },
+      "properties_schema": {
+        "additionalProperties": false,
+        "properties": {
+          "project_type": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "project_type"
+        ],
+        "type": "object"
+      }
+    },
+    "project.diagnostic_cta_clicked": {
+      "event_schema_version": 1,
+      "description": "A visitor activated a contextual call to action that opens the project briefing.",
+      "privacy": {
+        "contains_pii": false,
+        "purpose": "product_analytics"
+      },
+      "properties_schema": {
+        "additionalProperties": false,
+        "properties": {
+          "placement": {
+            "type": "string"
+          },
+          "topic": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "placement",
+          "topic"
+        ],
+        "type": "object"
+      }
+    },
+    "project.whatsapp_clicked": {
+      "event_schema_version": 1,
+      "description": "A visitor opened a WhatsApp contact channel from a tracked call to action.",
+      "privacy": {
+        "contains_pii": false,
+        "purpose": "product_analytics"
+      },
+      "properties_schema": {
+        "additionalProperties": false,
+        "properties": {
+          "placement": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "placement"
+        ],
+        "type": "object"
+      }
+    }
+  }
+}

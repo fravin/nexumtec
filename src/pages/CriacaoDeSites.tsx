@@ -41,8 +41,8 @@ const whatsapp = `https://wa.me/5521981466912?text=${encodeURIComponent("Olá, N
 
 function ContactActions({ compact = false }: { compact?: boolean }) {
   return <div className="flex flex-col sm:flex-row gap-3 justify-center">
-    <Button asChild variant="hero" size="lg" className="h-auto min-h-12 whitespace-normal tracking-normal"><Link to="/briefing?tipo=site">{compact ? "Solicitar Diagnóstico Gratuito" : "Conversar sobre meu site"}<ArrowRight /></Link></Button>
-    <Button asChild variant="glass" size="lg" className="h-auto min-h-12 whitespace-normal tracking-normal"><a href={whatsapp} target="_blank" rel="noopener noreferrer"><MessageCircle />Falar no WhatsApp</a></Button>
+    <Button asChild variant="hero" size="lg" className="h-auto min-h-12 whitespace-normal tracking-normal"><Link to="/briefing?tipo=site" onClick={() => window.__lovableEvents?.track?.("project.diagnostic_cta_clicked", { placement: compact ? "website_page_final" : "website_page_hero", topic: "presenca_digital" })}>{compact ? "Solicitar Diagnóstico Gratuito" : "Conversar sobre meu site"}<ArrowRight /></Link></Button>
+    <Button asChild variant="glass" size="lg" className="h-auto min-h-12 whitespace-normal tracking-normal"><a href={whatsapp} target="_blank" rel="noopener noreferrer" onClick={() => window.__lovableEvents?.track?.("project.whatsapp_clicked", { placement: compact ? "website_page_final" : "website_page_hero" })}><MessageCircle />Falar no WhatsApp</a></Button>
   </div>;
 }
 
@@ -63,7 +63,11 @@ export default function CriacaoDeSites() {
   const openExample = (i: number, e: React.MouseEvent<HTMLButtonElement>, list: WebsiteProject[]) => { triggerRef.current = e.currentTarget; setViewList(list); setSelected(i); };
   const step = (dir: 1 | -1) => setSelected(s => s === null ? s : (s + dir + viewList.length) % viewList.length);
   const chip = (active: boolean) => `min-h-11 px-4 text-xs border transition-colors ${active ? "bg-primary text-primary-foreground border-primary" : "bg-background text-muted-foreground border-border hover:text-foreground"}`;
-  useEffect(() => { window.scrollTo(0, 0); }, []);
+  useEffect(() => {
+    const id = window.location.hash.replace("#", "");
+    if (id) requestAnimationFrame(() => document.getElementById(id)?.scrollIntoView());
+    else window.scrollTo(0, 0);
+  }, []);
   return <div className="min-h-screen bg-background">
     <Seo title="Criação de Sites Profissionais no Rio de Janeiro | Nexum" description="Sites institucionais, landing pages e sites para clínicas. Design responsivo e estrutura para SEO. Nexum Tecnologia no Rio de Janeiro, com atendimento remoto no Brasil." path="/criacao-de-sites" jsonLd={websiteSchema} />
     <Header />
@@ -89,6 +93,7 @@ export default function CriacaoDeSites() {
         <div className="container max-w-6xl mx-auto px-5 sm:px-8">
           <AnimatedSection><p className="text-xs uppercase font-semibold text-primary mb-4">O formato certo para o seu objetivo</p><h2 className="font-serif text-3xl md:text-5xl text-foreground mb-5">Não é só ter um site.<br /><em>É ter o site certo.</em></h2><p className="text-muted-foreground max-w-2xl leading-relaxed mb-12">Apresentar sua empresa, receber pedidos ou apoiar uma campanha: cada objetivo pede uma experiência diferente. Planejamos a estrutura antes de desenhar a primeira página.</p></AnimatedSection>
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-px bg-border border border-border">{formats.map(({ icon: Icon, title, text, ideal }) => <article key={title} className="bg-card p-7 sm:p-8 flex flex-col"><Icon className="h-6 w-6 text-primary mb-6" /><h3 className="text-xl font-semibold text-foreground mb-3">{title}</h3><p className="text-sm text-muted-foreground leading-relaxed mb-6 flex-1">{text}</p><p className="text-xs text-primary border-t border-border pt-4">{ideal}</p></article>)}</div>
+          <div className="mt-10 border border-border bg-secondary p-7 sm:p-9 grid md:grid-cols-[1.4fr_1fr] gap-7 items-center"><div><p className="text-xs uppercase font-semibold text-primary mb-3">Guia para clínicas e consultórios</p><h3 className="font-serif text-3xl text-foreground mb-3">Da primeira pesquisa ao contato com a recepção</h3><p className="text-sm text-muted-foreground leading-relaxed">Veja o que um site de saúde precisa apresentar, como facilitar o agendamento e quais cuidados tomar com conteúdo, privacidade e comunicação profissional.</p></div><Button asChild variant="outline" size="lg" className="min-h-12 md:justify-self-end"><Link to="/sites-para-clinicas">Conhecer sites para clínicas<ArrowRight /></Link></Button></div>
         </div>
       </section>
 

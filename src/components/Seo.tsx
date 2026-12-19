@@ -11,6 +11,8 @@ interface SeoProps {
   path: string;
   /** Optional extra JSON-LD nodes injected for this route */
   jsonLd?: Record<string, unknown> | Record<string, unknown>[];
+  /** Social sharing format for articles */
+  type?: "website" | "article";
   noindex?: boolean;
 }
 
@@ -34,7 +36,7 @@ const upsertLink = (rel: string, href: string) => {
   el.setAttribute("href", href);
 };
 
-const Seo = ({ title, description, path, jsonLd, noindex }: SeoProps) => {
+const Seo = ({ title, description, path, jsonLd, type = "website", noindex }: SeoProps) => {
   const jsonLdKey = jsonLd ? JSON.stringify(jsonLd) : "";
 
   useEffect(() => {
@@ -47,7 +49,7 @@ const Seo = ({ title, description, path, jsonLd, noindex }: SeoProps) => {
     upsertMeta("property", "og:title", title);
     upsertMeta("property", "og:description", description);
     upsertMeta("property", "og:url", url);
-    upsertMeta("property", "og:type", "website");
+    upsertMeta("property", "og:type", type);
     upsertMeta("property", "og:locale", "pt_BR");
     upsertMeta("property", "og:site_name", "Nexum Tecnologia");
     upsertMeta("property", "og:image", OG_IMAGE);
@@ -94,7 +96,7 @@ const Seo = ({ title, description, path, jsonLd, noindex }: SeoProps) => {
         document.head.querySelector('meta[name="robots"]')?.remove();
       }
     };
-  }, [title, description, path, noindex, jsonLdKey]);
+  }, [title, description, path, type, noindex, jsonLdKey]);
 
   return null;
 };

@@ -18,6 +18,7 @@ import Footer from "@/components/Footer";
 import WhatsAppButton from "@/components/WhatsAppButton";
 import ScrollToTop from "@/components/ScrollToTop";
 import AIChatbot from "@/components/AIChatbot";
+import BlogReadings from "@/components/BlogReadings";
 import { Button } from "@/components/ui/button";
 import { AnimatedSection } from "@/components/AnimatedSection";
 import {
@@ -170,11 +171,13 @@ const faqJsonLd = {
 
 const serviceJsonLd = {
   "@context": "https://schema.org",
-  "@type": "MedicalBusiness",
+  "@type": "ProfessionalService",
   name: "Nexum Tecnologia — Saúde",
   description:
     "Tecnologia humanizada para clínicas e hospitais: faturamento, glosas, prontuário, estoque e indicadores.",
   url: "https://www.nexumtec.com.br/saude",
+  provider: { "@id": "https://www.nexumtec.com.br/#organization" },
+  parentOrganization: { "@id": "https://www.nexumtec.com.br/#organization" },
   areaServed: "BR",
 };
 
@@ -255,22 +258,21 @@ const Saude = () => {
               <AnimatedSection animation="slideInLeft">
                 <div className="section-label mb-4">Quem fala com você</div>
                 <h2 className="serif-display text-3xl md:text-4xl text-foreground leading-tight">
-                  Eu entendo a sua rotina porque <em>vivi ela</em>.
+                  Nossa experiência nasceu dentro da <em>rotina da saúde</em>.
                 </h2>
               </AnimatedSection>
               <AnimatedSection animation="slideInRight">
                 <div className="space-y-4 text-foreground/90 leading-relaxed">
                   <p>
-                    Antes de programar uma linha de código, passei 15+ anos dentro do
-                    hospital — recepção lotada, convênio glosando, estoque que some, equipe
-                    cobrando relatório que ninguém tinha tempo de fazer. Eu conheço esse
-                    barulho.
+                    A Nexum nasceu da experiência de Flávio de Souza: mais de 15 anos na
+                    área da saúde, convivendo com recepção lotada, convênio glosando, estoque
+                    que some e relatórios que consomem o tempo da equipe.
                   </p>
                   <p>
-                    Hoje, formado em Sistemas de Informação e pós-graduado em Ciência de
-                    Dados e Big Data Analytics, eu uso tecnologia para resolver
-                    <em> exatamente</em> essas dores. Não falo "stack", não falo "deploy".
-                    Falo de fechamento de mês, de glosa que voltou, de paciente que faltou.
+                    Essa trajetória inclui formação em Sistemas de Informação e pós-graduação
+                    em Ciência de Dados e Big Data Analytics. Na Nexum, usamos tecnologia para
+                    resolver <em>exatamente</em> essas dores, falando de fechamento de mês,
+                    glosa recuperada e paciente que faltou — não de jargão técnico.
                   </p>
                   <p className="text-accent font-medium">
                     A Nexum Tecnologia nasceu para entregar tecnologia que cabe na clínica
@@ -479,6 +481,8 @@ const Saude = () => {
             </div>
           </div>
         </section>
+
+        <BlogReadings topic="saude" title="Gestão, tecnologia e cuidado na prática" description="Leituras para ajudar gestores e equipes a avaliar processos, dados e inovação na saúde." />
 
         {/* FAQ */}
         <section className="py-16 sm:py-20 md:py-24 lg:py-32 bg-background">

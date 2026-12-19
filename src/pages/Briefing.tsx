@@ -114,6 +114,7 @@ const Briefing = () => {
     });
     setSending(false);
     if (error) { toast({ title: "Erro ao enviar", description: "Tente novamente ou envie pelo WhatsApp.", variant: "destructive" }); return; }
+    window.__lovableEvents?.track?.("project.briefing_submitted", { project_type: str(data.projectType) });
     localStorage.removeItem(DRAFT_KEY);
     setDone(true);
     window.scrollTo({ top: 0, behavior: "smooth" });

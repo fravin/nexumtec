@@ -9,6 +9,7 @@ import Sobre from "./pages/Sobre";
 import Saude from "./pages/Saude";
 import Negocios from "./pages/Negocios";
 import CriacaoDeSites from "./pages/CriacaoDeSites";
+import SitesParaClinicas from "./pages/SitesParaClinicas";
 import Contato from "./pages/Contato";
 import Briefing from "./pages/Briefing";
 import GerenciarModelos from "./pages/GerenciarModelos";
@@ -32,6 +33,7 @@ const App = () => (
             <Route path="/saude" element={<Saude />} />
             <Route path="/negocios" element={<Negocios />} />
             <Route path="/criacao-de-sites" element={<CriacaoDeSites />} />
+            <Route path="/sites-para-clinicas" element={<SitesParaClinicas />} />
             <Route path="/contato" element={<Contato />} />
             <Route path="/briefing" element={<Briefing />} />
             <Route path="/gerenciar-modelos" element={<GerenciarModelos />} />

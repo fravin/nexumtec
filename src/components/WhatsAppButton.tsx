@@ -6,6 +6,7 @@ const WhatsAppButton = () => {
   const defaultMessage = "Olá! Vim do site da Nexum e gostaria de agendar um diagnóstico gratuito.";
 
   const handleClick = () => {
+    window.__lovableEvents?.track?.("project.whatsapp_clicked", { placement: "floating_button" });
     const url = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(defaultMessage)}`;
     window.open(url, '_blank');
   };
